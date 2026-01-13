@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <title>ODM Studio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1c2d;
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: #00ffcc;
+        }
+        .box {
+            background: #112f4a;
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: auto;
+        }
+        a {
+            color: #00ffcc;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h1>ODM Studio</h1>
+    <p>Broadcast & Production</p>
+    <p>Cricket | Football | Live Events</p>
+
+    <p>📞 Contact: 01911528934</p>
+    <p>🌐 Website: <a href="#">odmstudiobd.com</a></p>
+
+    <p>🎥 Professional Live Broadcast Service</p>
+</div>
+
+</body>
+</html>
